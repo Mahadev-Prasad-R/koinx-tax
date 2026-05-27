@@ -153,7 +153,7 @@ const TaxOptimizerPanel = () => {
         {/* Dynamic Interactive Chart Stack */}
         <div className="flex flex-col gap-4">
           {/* Legend / Metrics */}
-          <div className="flex flex-wrap items-center justify-between gap-4 text-xs">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs">
             <div className="flex flex-col gap-0.5">
               <div className="flex items-center gap-1.5 text-dark-400">
                 <span className="w-2.5 h-2.5 rounded-full bg-dark-500" />

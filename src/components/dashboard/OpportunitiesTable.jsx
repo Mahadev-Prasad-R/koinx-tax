@@ -32,7 +32,7 @@ const OpportunitiesTable = () => {
         </div>
         <div className="divide-y divide-surface-border">
           {[...Array(4)].map((_, i) => (
-            <div key={i} className="px-5 py-4 flex items-center justify-between gap-4">
+            <div key={i} className="px-5 py-4 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-3">
                 <div className="skeleton w-9 h-9 rounded-full" />
                 <div className="flex flex-col gap-1.5">
@@ -78,7 +78,7 @@ const OpportunitiesTable = () => {
           return (
             <div
               key={holding.id}
-              className={`px-5 py-4 flex items-center justify-between gap-4 transition-colors duration-150 ${
+              className={`px-5 py-4 flex flex-col gap-4 md:flex-row md:items-center md:justify-between transition-colors duration-150 ${
                 harvested ? 'bg-profit-bg/30' : 'hover:bg-surface-light/40'
               }`}
             >

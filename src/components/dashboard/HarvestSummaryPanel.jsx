@@ -62,7 +62,7 @@ const HarvestSummaryPanel = () => {
         {/* Positions list */}
         <div className="divide-y divide-surface-border">
           {harvestList.map(holding => (
-            <div key={holding.id} className="px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-surface-light/40 transition-colors">
+            <div key={holding.id} className="px-5 py-3.5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between hover:bg-surface-light/40 transition-colors">
               <div className="flex items-center gap-3 min-w-0">
                 <img
                   src={holding.logo}
